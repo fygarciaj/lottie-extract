@@ -1,0 +1,30 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Lottie Viewer Sidebar</title>
+    <link rel="stylesheet" href="sidebar.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Lottie Viewer</h1>
+      <div id="file-count" class="file-count"></div>
+      <div id="lottie-list" class="lottie-list">
+        <!-- Files will be listed here -->
+        <p class="empty-state">No lottie files detected yet.</p>
+      </div>
+
+      <div class="network-log-section">
+        <h3>Network Log (Last 50 GET requests)</h3>
+        <div id="network-log-list" class="network-log-list"></div>
+      </div>
+
+      <div class="debug-section">
+        <h3>Debug Log</h3>
+        <div id="debug-log" class="debug-log"></div>
+      </div>
+    </div>
+    <script src="../lib/lottie.min.js"></script>
+    <script src="sidebar.js"></script>
+  </body>
+</html>

@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Lottie Viewer",
+  "version": "1.0.0",
+  "description": "Detecta, descarga y visualiza archivos Lottie (.lottie y .json) de páginas web.",
+  "permissions": ["storage", "sidePanel", "tabs", "activeTab", "webRequest"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["injected.js"],
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "all_frames": true
+    }
+  ],
+  "side_panel": {
+    "default_path": "sidebar/sidebar.html"
+  },
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "Lottie Viewer"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
